@@ -11,7 +11,7 @@
   - [Use cases](https://github.com/saanchi365/wiki-pages-demo/blob/main/docs/use-cases.md)
 
 **🗺️ Flowcharts**
-- [[Flowcharts|flowcharts]]
+- [[Flowcharts]]
   - [Borrow a book](https://github.com/saanchi365/wiki-pages-demo/blob/main/flowcharts/borrow-a-book.md)
   - [Return a book](https://github.com/saanchi365/wiki-pages-demo/blob/main/flowcharts/return-a-book.md)
 
